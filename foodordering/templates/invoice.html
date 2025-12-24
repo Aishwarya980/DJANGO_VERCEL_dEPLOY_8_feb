@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>invoice#{{order_number}}</title>
+    <style>
+        body{font-family : Arial,sans-serif: padding:20px;}
+        table{width:100% ; border-collapse:collapse; margin-top:20px;}
+         table th {
+        background: #3989c6;
+        color: black;
+        font-weight: bold;
+        padding: 12px;
+        text-align: left;
+        font-size: 14px;
+    }
+
+  table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    font-size: 14px;
+  }
+  table tbody tr:nth-child(even) {
+    background: #f9f9f9;
+  }
+
+  table tfoot th,
+  table tfoot td {
+    background: #3989c6;
+    font-weight: bold;
+    color:black;
+    padding: 12px;
+  }
+
+  .text-right {
+    text-align: right;
+  }
+
+  .print-btn {
+    text-align: center;
+    margin-top: 30px;
+  }
+
+
+    .print-btn button {
+    padding: 10px 25px;
+    font-size: 20px;
+    background: #3989c6;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+
+  .print-btn button:hover {
+    background: #306090;
+  }
+        .invoice-container{
+             max-width:900px;
+             margin:auto;
+             padding:20px;
+             border : 1px solid #ddd;
+             background : #fff;
+        }
+        h2 {
+             text-align: center;
+            margin-bottom: 10px;
+         }
+
+         @media print {
+         .print-btn { display: none; }
+         body { margin: 0; }
+             }
+    </style>
+
+
+<body>
+    <div class="invoice-container">
+
+
+    <div class="info">
+        <h2>Invoice for order #{{order_number}}</h2>
+        <p><strong>Date:</strong>{{address.order_time}}</p>
+        <p><strong>Address:</strong>{{address.address}}</p>
+    </div>
+
+        <hr>
+        <table>
+            <thead>
+                <tr>
+                <th>#</th>
+                <th>Food</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+               {% for  order in orders %}
+               <tr>
+                    <td>{{forloop.counter}}</td>
+                    <td>{{order.food.item_name}}</td>
+                    <td>{{order.food.item_price}}</td>
+                    <td>{{order.quantity}}</td>
+                    <td>Rs.{{order.food.item_price}}</td>
+
+               </tr>
+
+               {% endfor %}
+            </tbody>
+            <tfoot>
+              <tr>
+                  <th colspan="4" style="text-align:right ">Grand Total</th>
+                  <th style="text-align: right">Rs.{{grand_total}}</th>
+
+              </tr>
+            </tfoot>
+        </table>
+    <div class="print-btn" style="margin-top:30px ">
+        <button onclick="window.print()">Print Invoice</button>
+    </div>
+
+    </div>
+</body>
+</html>
