@@ -9,11 +9,49 @@ https://docs.djangoproject.com/en/3.2/topics/settings/
 For the full list of settings and their values, see
 https://docs.djangoproject.com/en/3.2/ref/settings/
 """
-
+#migrating to postgress database
+import os
+import dj_database_url
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
+
+
+''' 
+# Default SQLite database — works locally, keeps your old data
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': BASE_DIR / 'db.sqlite3',
+    }
+}
+'''
+DATABASES ={
+    'default':dj_database_url.config(
+        default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
+
+        conn_max_age=600
+    )
+}
+
+# Postgres config from Render (DATABASE_URL)
+'''  
+POSTGRES_DB = dj_database_url.config(
+    default=None,  # This avoids overriding if no DATABASE_URL exists
+    conn_max_age=600,
+)
+
+if POSTGRES_DB:
+    DATABASES = {
+        'default': POSTGRES_DB
+    }
+else:
+    DATABASES = {
+        'default': SQLITE_DB
+    }
+
+'''
 
 
 # Quick-start development settings - unsuitable for production
@@ -76,15 +114,6 @@ TEMPLATES = [
 WSGI_APPLICATION = 'backend.wsgi.application'
 
 
-# Database
-# https://docs.djangoproject.com/en/3.2/ref/settings/#databases
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
-    }
-}
 
 # Password validation
 # https://docs.djangoproject.com/en/3.2/ref/settings/#auth-password-validators
