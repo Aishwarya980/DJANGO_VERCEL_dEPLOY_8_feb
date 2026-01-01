@@ -4,9 +4,13 @@ whitenoise
 psycopg2-binary
 uvicorn==0.22.0
 dj-database-url
-
+pipwin==0.5.0
+pypiwin32==223
 djangorestframework
 django-cors-headers
+virtualenv==20.1.0
+virtualenvwrapper-win==1.2.7
+
 
 
 
