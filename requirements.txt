@@ -3,5 +3,7 @@ gunicorn
 whitenoise
 psycopg2-binary
 uvicorn==0.22.0
+dj-database-url
+
 
 
