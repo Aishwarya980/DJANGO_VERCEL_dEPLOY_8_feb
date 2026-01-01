@@ -4,12 +4,14 @@ whitenoise
 psycopg2-binary
 uvicorn==0.22.0
 dj-database-url
-
-
+Pillow==8.0.1
+brotli==1.2.0
+requests==2.24.0
 djangorestframework
 django-cors-headers
 virtualenv==20.1.0
 virtualenvwrapper-win==1.2.7
+
 
 
 
