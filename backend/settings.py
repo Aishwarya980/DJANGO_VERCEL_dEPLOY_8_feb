@@ -17,8 +17,7 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-
-''' 
+'''
 # Default SQLite database — works locally, keeps your old data
 DATABASES = {
     'default': {
@@ -26,7 +25,7 @@ DATABASES = {
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
-'''
+
 DATABASES ={
     'default':dj_database_url.config(
         default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
@@ -34,24 +33,20 @@ DATABASES ={
         conn_max_age=600
     )
 }
-
-# Postgres config from Render (DATABASE_URL)
-'''  
-POSTGRES_DB = dj_database_url.config(
-    default=None,  # This avoids overriding if no DATABASE_URL exists
-    conn_max_age=600,
-)
-
-if POSTGRES_DB:
-    DATABASES = {
-        'default': POSTGRES_DB
-    }
-else:
-    DATABASES = {
-        'default': SQLITE_DB
-    }
-
 '''
+#postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
+
+DATABASES ={
+    'default':{
+        "ENGINE":'django.db.backends.postgresql',
+        "NAME": 'railway',
+        "USER":'postgres',
+        "PASSWORD":'OTzHRpyFARYSaMiBvqqunArtPpbDhzaq',
+        "HOST":'metro.proxy.rlwy.net',
+        'PORT':'57754'
+    }
+}
+
 
 
 # Quick-start development settings - unsuitable for production
@@ -61,11 +56,10 @@ else:
 SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-#DEBUG = True
+DEBUG = True
 
-#ALLOWED_HOSTS = []
-
-
+ALLOWED_HOSTS = ['.vercel.app','now.sh','127.0.0.1','localhost'],
+'''
 SECRET_KEY   = os.environ.get('SECRET_KEY',default='django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b')
 
 #debug should be faluse in production
@@ -78,7 +72,7 @@ RENDER_EXTERNAL_HOSTNAME = os.environ.get('dpg-d5alu52li9vc73b93ph0-a')
 if RENDER_EXTERNAL_HOSTNAME :
     ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
 
-
+'''
 # Application definition
 
 INSTALLED_APPS = [
@@ -127,7 +121,6 @@ TEMPLATES = [
 WSGI_APPLICATION = 'backend.wsgi.application'
 
 
-
 # Password validation
 # https://docs.djangoproject.com/en/3.2/ref/settings/#auth-password-validators
 
@@ -167,6 +160,13 @@ USE_TZ = True
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / "staticfiles"
 STATICFILES_STORAGE = "whitenoise.storage.CompressedStaticFilesStorage"
+
+
+# ... other settings
+STATICFILES_DIRS = [BASE_DIR / 'static']
+
+# Use an external database as Vercel does not support SQLite in production.
+
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR/'media'
