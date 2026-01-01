@@ -5,5 +5,10 @@ psycopg2-binary
 uvicorn==0.22.0
 dj-database-url
 
+djangorestframework
+django-cors-headers
+
+
+
 
 
