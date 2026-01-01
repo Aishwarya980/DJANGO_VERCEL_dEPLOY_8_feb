@@ -46,7 +46,7 @@ more-itertools==8.6.0
 mysql==0.0.2
 mysql-connector==2.2.9
 mysql-connector-python==8.0.22
-mysqlclient @ file:///C:/Users/Admin/mysqlclient-1.4.6-cp37-cp37m-win_amd64.whl
+
 numpy==1.19.4
 packaging==20.8
 pandas==1.1.5
@@ -91,4 +91,5 @@ wolframalpha==4.1.1
 xmltodict==0.12.0
 zipp==3.4.0
 django>=3.2.1
+
 
