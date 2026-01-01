@@ -12,7 +12,7 @@ services:
     buildCommand: './build.sh'
     startCommand: 'python -m gunicorn backend_db.asgi:application -k uvicorn.workers.UvicornWorker'
     envVars:
-      - key: DATABASE_URL
+      - key: postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a/backend_db_u2cm
         fromDatabase:
           name: backend_db
           property: connectionString
