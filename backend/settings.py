@@ -61,9 +61,22 @@ else:
 SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+#DEBUG = True
+
+#ALLOWED_HOSTS = []
+
+
+SECRET_KEY   = os.environ.get('SECRET_KEY',default='django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b')
+
+#debug should be faluse in production
+DEBUG = 'RENDER' not in os.environ
+# SECURITY WARNING: don't run with debug turned on in production!
+#DEBUG = True
 
 ALLOWED_HOSTS = []
+RENDER_EXTERNAL_HOSTNAME = os.environ.get('dpg-d5alu52li9vc73b93ph0-a')
+if RENDER_EXTERNAL_HOSTNAME :
+    ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
 
 
 # Application definition
