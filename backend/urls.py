@@ -26,9 +26,5 @@ urlpatterns = [
 
 ]
 urlpatterns += static(settings.MEDIA_URL,document_root=settings.MEDIA_ROOT)
-#urlpatterns += staticfiles_urlpatterns()
-<<<<<<< HEAD
-#urlpatterns += staticfiles_urlpatterns()
-=======
->>>>>>> cb2fa0ed4db7fe84797f316e97a50d2757755893
-urlpatterns += static(settings.STATIC_URL,document_root=settings.STATIC_ROOT)
+urlpatterns += staticfiles_urlpatterns()
+# += static(settings.STATIC_URL,document_root=settings.STATIC_ROOT)
