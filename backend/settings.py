@@ -73,37 +73,32 @@ SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b
 DEBUG = True
 #DEBUG= False
 
-ALLOWED_HOSTS = []
-#ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
-
-'''
-SECRET_KEY   = os.environ.get('SECRET_KEY',default='django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b')
-
-#debug should be false in production
-DEBUG = 'RENDER' not in os.environ
-# SECURITY WARNING: don't run with debug turned on in production!
-#DEBUG = True
-
-ALLOWED_HOSTS = []
-RENDER_EXTERNAL_HOSTNAME = os.environ.get('dpg-d5alu52li9vc73b93ph0-a')
-if RENDER_EXTERNAL_HOSTNAME :
-    ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
-
-'''
-# Application definition
-
-INSTALLED_APPS = [
-    'django.contrib.admin',
-    'django.contrib.auth',
-    'django.contrib.contenttypes',
-    'django.contrib.sessions',
-    'django.contrib.messages',
-    'django.contrib.staticfiles',
-    'foodordering',
-    'corsheaders',
-    'rest_framework',
+    'cloudinary_storage',
 ]
 CORS_ALLOW_ALL_ORIGINS = True
+
+import cloudinary
+import cloudinary.uploader
+import cloudinary.api
+
+
+DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
+
+#cloudinary.config(
+ #   'CLOUD_NAME'=os.environ.get('dlfxaa8zk'),
+  #  'API_KEY'=os.environ.get('293788674824148'),
+   # 'API_SECRET'=os.environ.get("**********"),
+#)
+cloudinary.config(
+    cloud_name=os.environ.get('CLOUD_NAME'),
+    api_key=os.environ.get('API_KEY'),
+    api_secret=os.environ.get('API_SECRET'),
+)
+CLOUDINARY_STORAGE = {
+    'CLOUD_NAME': os.environ.get('CLOUDINARY_CLOUD_NAME'),
+    'API_KEY': os.environ.get('CLOUDINARY_API_KEY'),
+    'API_SECRET': os.environ.get('CLOUDINARY_API_SECRET'),
+}
 
 MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
@@ -179,7 +174,10 @@ STATIC_URL = '/static/'
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 #STATIC_ROOT = BASE_DIR / "staticfiles"
 STATICFILES_STORAGE = "whitenoise.storage.CompressedStaticFilesStorage"
-STATICFILES_DIRS = [os.path.join(BASE_DIR,'static')]
+STATICFILES_DIRS = []
+
+if (BASE_DIR / "static").exists():
+    STATICFILES_DIRS.append(BASE_DIR / "static")
 
 # ... other settings
 #STATICFILES_DIRS = [BASE_DIR / 'static']
@@ -187,10 +185,11 @@ STATICFILES_DIRS = [os.path.join(BASE_DIR,'static')]
 # Use an external database as Vercel does not support SQLite in production.
 
 
-MEDIA_URL = '/media/'
+#MEDIA_URL = '/media/'
 #MEDIA_ROOT = BASE_DIR/'media'
-MEDIA_ROOT = os.path.join(BASE_DIR,'media')
+#MEDIA_ROOT = os.path.join(BASE_DIR,'media')
 # Default primary key field type
 # https://docs.djangoproject.com/en/3.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+ 
