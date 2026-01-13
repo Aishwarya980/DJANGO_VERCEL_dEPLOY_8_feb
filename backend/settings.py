@@ -73,8 +73,8 @@ SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b
 DEBUG = True
 #DEBUG= False
 
-<<<<<<< HEAD
-=======
+
+
 ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
@@ -105,7 +105,6 @@ INSTALLED_APPS = [
     'corsheaders',
     'rest_framework',
     'cloudinary',
->>>>>>> c90876a8be936b6cabec273001b6cc0022c7cdeb
     'cloudinary_storage',
 ]
 CORS_ALLOW_ALL_ORIGINS = True
