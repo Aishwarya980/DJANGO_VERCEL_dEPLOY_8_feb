@@ -26,13 +26,23 @@ DATABASES = {
     }
 }
 '''
-DATABASES ={
-    'default':dj_database_url.config(
-        default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
+#DATABASES ={
+ #   'default':dj_database_url.config(
+ #       default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
+#
+ #       conn_max_age=600
+  #  )}
 
-        conn_max_age=600
+
+#This tells Django to read the Render PostgreSQL connection string from the DATABASE_URL environment variable.
+DATABASES = {
+    "default": dj_database_url.config(
+        default=os.getenv("DATABASE_URL"),
+        conn_max_age=600,
+        ssl_require=True   # recommended for remote DB
     )
 }
+
 
 
 
@@ -60,8 +70,8 @@ DATABASES ={
 SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-#DEBUG = True
-DEBUG= False
+DEBUG = True
+#DEBUG= False
 
 ALLOWED_HOSTS = []
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
