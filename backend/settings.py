@@ -74,6 +74,10 @@ DEBUG = True
 #DEBUG= False
 
 
+<<<<<<< HEAD
+=======
+
+>>>>>>> 82fd642e5290fd4f9ea2549293afcc4a7986f359
 ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
@@ -103,7 +107,11 @@ INSTALLED_APPS = [
     'corsheaders',
     'rest_framework',
     'cloudinary',
+<<<<<<< HEAD
    # 'cloudinary_storage',
+=======
+    'cloudinary_storage',
+>>>>>>> 82fd642e5290fd4f9ea2549293afcc4a7986f359
 ]
 CORS_ALLOW_ALL_ORIGINS = True
 
