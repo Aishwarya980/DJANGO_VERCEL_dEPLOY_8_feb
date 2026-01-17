@@ -25,7 +25,7 @@ DATABASES = {
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
-'''
+
 DATABASES ={
     'default':dj_database_url.config(
         default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
@@ -41,8 +41,6 @@ DATABASES = {
         ssl_require=True   # recommended for remote DB
     )
 }
-
-'''
 
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
