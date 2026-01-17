@@ -17,7 +17,7 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-'''
+
 # Default SQLite database — works locally, keeps your old data
 DATABASES = {
     'default': {
@@ -43,7 +43,7 @@ DATABASES = {
     )
 }
 
-
+'''
 
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
@@ -73,8 +73,7 @@ SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b
 DEBUG = True
 #DEBUG= False
 
-<<<<<<< HEAD
-=======
+
 ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
@@ -93,7 +92,6 @@ if RENDER_EXTERNAL_HOSTNAME :
 
 '''
 # Application definition
-
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
@@ -105,34 +103,47 @@ INSTALLED_APPS = [
     'corsheaders',
     'rest_framework',
     'cloudinary',
->>>>>>> c90876a8be936b6cabec273001b6cc0022c7cdeb
-    'cloudinary_storage',
+   # 'cloudinary_storage',
 ]
 CORS_ALLOW_ALL_ORIGINS = True
 
-import cloudinary
+import cloudinary 
 import cloudinary.uploader
-import cloudinary.api
+import cloudinary.api 
+#import cloudinary_storage
 
 
-DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
+cloudinary.config(
+    cloud_name='dlfxaa8zk',
+    api_key='293788674824148',
+    api_secret="G1ETvkEGQ28QQTyIfKuvuPduAB0",
+)
+'''
+CLOUDINARY_STORAGE = {
+    'CLOUD_NAME': 'dlfxaa8zk',
+    'API_KEY': '293788674824148',
+    'API_SECRET': 'G1ETvKEGQ28QQTyIfKuvuPduAB0',
+}
+'''
+#DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
-#cloudinary.config(
- #   'CLOUD_NAME'=os.environ.get('dlfxaa8zk'),
-  #  'API_KEY'=os.environ.get('293788674824148'),
-   # 'API_SECRET'=os.environ.get("**********"),
-#)
+
+
+
+''' 
+
 cloudinary.config(
     cloud_name=os.environ.get('CLOUD_NAME'),
     api_key=os.environ.get('API_KEY'),
     api_secret=os.environ.get('API_SECRET'),
 )
+
 CLOUDINARY_STORAGE = {
     'CLOUD_NAME': os.environ.get('CLOUDINARY_CLOUD_NAME'),
     'API_KEY': os.environ.get('CLOUDINARY_API_KEY'),
     'API_SECRET': os.environ.get('CLOUDINARY_API_SECRET'),
 }
-
+'''
 MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
@@ -201,7 +212,7 @@ USE_TZ = True
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/3.2/howto/static-files/
-
+'''
 STATIC_URL = '/static/'
 #STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles_build','static')
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
@@ -211,14 +222,25 @@ STATICFILES_DIRS = []
 
 if (BASE_DIR / "static").exists():
     STATICFILES_DIRS.append(BASE_DIR / "static")
+'''
+#to test locally on laptop not on server
+STATIC_URL = '/static/'
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles_build','static')
+STATICFILES_DIRS = [BASE_DIR / 'static']
+#STATIC_ROOT = BASE_DIR / "staticfiles"
+STATICFILES_STORAGE = "whitenoise.storage.CompressedStaticFilesStorage"
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+STATICFILES_DIRS = []
 
+if (BASE_DIR / "static").exists():
+    STATICFILES_DIRS.append(BASE_DIR / "static")
 # ... other settings
 #STATICFILES_DIRS = [BASE_DIR / 'static']
 
 # Use an external database as Vercel does not support SQLite in production.
 
 
-#MEDIA_URL = '/media/'
+MEDIA_URL = '/media/'
 #MEDIA_ROOT = BASE_DIR/'media'
 #MEDIA_ROOT = os.path.join(BASE_DIR,'media')
 # Default primary key field type

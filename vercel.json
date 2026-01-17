@@ -10,11 +10,8 @@
       }
     },
     {
-<<<<<<< HEAD
       "src": "build_files.sh",
-=======
-      "src": "build.sh",
->>>>>>> c90876a8be936b6cabec273001b6cc0022c7cdeb
+      
       "use": "@vercel/static-build",
       "config": {
         "distDir": "staticfiles"

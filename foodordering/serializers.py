@@ -12,7 +12,9 @@ class  CategorySerializer(serializers.ModelSerializer):
 
 class FoodSerializer(serializers.ModelSerializer):
     category_name = serializers.CharField(source='category.category_name',read_only=True)
-    image = serializers.ImageField(required=False)
+    #image = serializers.ImageField(required=False)
+    #image = serializers.ImageField(use_url=True)
+    image = serializers.CharField(source='image.url',read_only=True,)
     is_available = serializers.BooleanField(required=False,default=True)
     class Meta:
         model = Food
@@ -79,8 +81,9 @@ class OrderDetailSerializer(serializers.ModelSerializer):
 class OrderedFoodSerializer(serializers.ModelSerializer):
     item_name = serializers.CharField(source='food.item_name')
     item_price = serializers.CharField(source='food.item_price')
-    image = serializers.ImageField(source='food.image')
-
+   #image = serializers.ImageField(source='food.image')
+    image = serializers.CharField(source='food.image.url',read_only=True)
+    #image = serializers.ImageField(use_url=True)
     class Meta:
         model = Order
         fields = ['item_name','item_price','image',]
@@ -96,7 +99,11 @@ class WishlistSerializer(serializers.ModelSerializer):
     item_name = serializers.CharField(source='food.item_name')
     item_price = serializers.CharField(source='food.item_price')
     item_description = serializers.CharField(source='food.item_description')
-    image = serializers.ImageField(source='food.image')
+   # image = serializers.ImageField(source='food.image')
+   # image = serializers.ImageField(use_url=True)
+    #image = serializers.CharField(source='image.url',read_only=True)
+    image = serializers.CharField(source='food.image.url', read_only=True)
+
     is_available = serializers.CharField(source='food.is_available')
     class Meta:
         model = Wishlist
