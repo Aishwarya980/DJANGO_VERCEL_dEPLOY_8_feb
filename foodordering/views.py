@@ -1,4 +1,4 @@
-
+from django.views.decorators.csrf import csrf_exempt
 from django.shortcuts import render
 from django.contrib.auth import authenticate
 from rest_framework.decorators  import api_view,parser_classes
@@ -65,6 +65,7 @@ def random_foods(request):
     return Response(serializer.data)
 
 from django.contrib.auth.hashers import  make_password
+@csrf_exempt 
 @api_view(['POST'])
 def register_user(request):
     first_name = request.data.get('firstname')
@@ -80,6 +81,7 @@ def register_user(request):
 
 from django.db.models import  Q
 from django.contrib.auth.hashers import check_password
+@csrf_exempt 
 @api_view(['POST'])
 def login_user(request):
     identifier = request.data.get('emailcont')
