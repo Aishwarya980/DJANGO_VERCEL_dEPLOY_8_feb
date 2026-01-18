@@ -93,11 +93,21 @@ INSTALLED_APPS = [
     'cloudinary_storage',
 
 ]
-CORS_ALLOW_ALL_ORIGINS = True
+#CORS_ALLOW_ALL_ORIGINS = True
+# 1. Allow the frontend to call the API (CORS)
 CSRF_TRUSTED_ORIGINS = [
      # If testing locally
     "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app"  # Replace with your actual frontend URL
 ]
+
+
+CORS_ALLOW_CREDENTIALS = True
+
+# 2. Allow the frontend to submit forms (CSRF)
+CSRF_TRUSTED_ORIGINS = [
+   "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app" 
+]
+
 import cloudinary 
 import cloudinary.uploader
 import cloudinary.api 
