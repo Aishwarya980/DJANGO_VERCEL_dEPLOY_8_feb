@@ -26,11 +26,11 @@ DATABASES = {
     }
 }
 
-DATABASES ={
-    'default':dj_database_url.config(
-        default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
-        conn_max_age=600
-)}
+#DATABASES ={
+ #   'default':dj_database_url.config(
+  #      default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
+   #     conn_max_age=600
+#)}
 
 '''
 #This tells Django to read the Render PostgreSQL connection string from the DATABASE_URL environment variable.
