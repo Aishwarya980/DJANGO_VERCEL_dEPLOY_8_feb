@@ -189,13 +189,19 @@ TEMPLATES = [
 WSGI_APPLICATION = 'backend.wsgi.application'
 
 # In settings.py
-
-# If your frontend is on Vercel, add the URL here.
-# It must include the scheme (http:// or https://)
 CSRF_TRUSTED_ORIGINS = [
      # If testing locally
     "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app"  # Replace with your actual frontend URL
 ]
+
+
+CORS_ALLOW_CREDENTIALS = True
+
+# 2. Allow the frontend to submit forms (CSRF)
+CSRF_TRUSTED_ORIGINS = [
+   "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app" 
+]
+
 # Password validation
 # https://docs.djangoproject.com/en/3.2/ref/settings/#auth-password-validators
 
