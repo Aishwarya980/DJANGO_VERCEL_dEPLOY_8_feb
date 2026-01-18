@@ -189,7 +189,7 @@ TEMPLATES = [
 WSGI_APPLICATION = 'backend.wsgi.application'
 
 # In settings.py
-CSRF_TRUSTED_ORIGINS = [
+CORS_ALLOWED_ORIGINS = [
      # If testing locally
     "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app"  # Replace with your actual frontend URL
 ]
