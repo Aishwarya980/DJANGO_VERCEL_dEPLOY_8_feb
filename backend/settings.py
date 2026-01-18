@@ -17,7 +17,7 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-
+'''
 # Default SQLite database — works locally, keeps your old data
 DATABASES = {
     'default': {
@@ -25,15 +25,14 @@ DATABASES = {
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
+
+DATABASES ={
+    'default':dj_database_url.config(
+        default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
+        conn_max_age=600
+)}
+
 '''
-#DATABASES ={
- #   'default':dj_database_url.config(
- #       default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
-#
- #       conn_max_age=600
-  #  )}
-
-
 #This tells Django to read the Render PostgreSQL connection string from the DATABASE_URL environment variable.
 DATABASES = {
     "default": dj_database_url.config(
@@ -42,11 +41,6 @@ DATABASES = {
         ssl_require=True   # recommended for remote DB
     )
 }
-
-''''''
-#REACT_APP_API_URL = https://your-backend.vercel.app
-
-'''
 
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
@@ -73,26 +67,14 @@ DATABASES ={
 SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
-#DEBUG= False
+#DEBUG = True
+DEBUG= False
+
 
 ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
 
-'''
-SECRET_KEY   = os.environ.get('SECRET_KEY',default='django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b')
 
-#debug should be false in production
-DEBUG = 'RENDER' not in os.environ
-# SECURITY WARNING: don't run with debug turned on in production!
-#DEBUG = True
-
-ALLOWED_HOSTS = []
-RENDER_EXTERNAL_HOSTNAME = os.environ.get('dpg-d5alu52li9vc73b93ph0-a')
-if RENDER_EXTERNAL_HOSTNAME :
-    ALLOWED_HOSTS.append(RENDER_EXTERNAL_HOSTNAME)
-
-'''
 # Application definition
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -105,13 +87,12 @@ INSTALLED_APPS = [
     'corsheaders',
     'rest_framework',
     'cloudinary',
-
    # 'cloudinary_storage',
-
-    'cloudinary_storage',
-
+    'cloudinary_storage',   
 ]
-CORS_ALLOW_ALL_ORIGINS = True
+
+
+
 
 import cloudinary 
 import cloudinary.uploader
@@ -124,6 +105,7 @@ cloudinary.config(
     api_key='293788674824148',
     api_secret="G1ETvkEGQ28QQTyIfKuvuPduAB0",
 )
+
 '''
 CLOUDINARY_STORAGE = {
     'CLOUD_NAME': 'dlfxaa8zk',
@@ -142,20 +124,9 @@ CLOUDINARY_STORAGE = {
 #DATABASE_URL=postgres://…
 
 
-''' 
+#DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
-cloudinary.config(
-    cloud_name=os.environ.get('CLOUD_NAME'),
-    api_key=os.environ.get('API_KEY'),
-    api_secret=os.environ.get('API_SECRET'),
-)
 
-CLOUDINARY_STORAGE = {
-    'CLOUD_NAME': os.environ.get('CLOUDINARY_CLOUD_NAME'),
-    'API_KEY': os.environ.get('CLOUDINARY_API_KEY'),
-    'API_SECRET': os.environ.get('CLOUDINARY_API_SECRET'),
-}
-'''
 MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
