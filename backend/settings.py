@@ -169,7 +169,7 @@ WSGI_APPLICATION = 'backend.wsgi.application'
 #]
 
 # DELETE THIS LINE
-#CORS_ALLOW_ALL_ORIGINS = True 
+CORS_ALLOW_ALL_ORIGINS = True 
 CORS_ALLOW_CREDENTIALS = True
 
 # 2. Allow the frontend to submit forms (CSRF)
