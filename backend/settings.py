@@ -163,10 +163,10 @@ TEMPLATES = [
 WSGI_APPLICATION = 'backend.wsgi.application'
 
 # In settings.py
-CORS_ALLOWED_ORIGINS = [
+#CORS_ALLOWED_ORIGINS = [
      # If testing locally
-    "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app"  # Replace with your actual frontend URL
-]
+ #   "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app"  # Replace with your actual frontend URL
+#]
 
 # DELETE THIS LINE
 #CORS_ALLOW_ALL_ORIGINS = True 
