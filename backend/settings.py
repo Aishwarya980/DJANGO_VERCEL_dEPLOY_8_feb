@@ -155,7 +155,11 @@ TEMPLATES = [
         },
     },
 ]
+#postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a/backend_db_u2cm
 
+#aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L
+#postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm
+#postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm
 WSGI_APPLICATION = 'backend.wsgi.application'
 
 # In settings.py
@@ -169,9 +173,9 @@ CORS_ALLOWED_ORIGINS = [
 CORS_ALLOW_CREDENTIALS = True
 
 # 2. Allow the frontend to submit forms (CSRF)
-CSRF_TRUSTED_ORIGINS = [
-   "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app" 
-]
+#CSRF_TRUSTED_ORIGINS = [
+ #  "https://vercel-deploy-react-frontend-i98r-q7wz2mu6d.vercel.app" 
+#]
 
 # Password validation
 # https://docs.djangoproject.com/en/3.2/ref/settings/#auth-password-validators
