@@ -2,29 +2,34 @@
   "builds": [
     {
       "src": "backend/wsgi.py",
-      "use": "@vercel/python",
-      "config": {
-        "maxLambdaSize": "15mb",
-        "runtime": "python3.11"
-      }
+      "use": "@vercel/python"
+      
     },
     {
       "src": "build_files.sh",
-
-      "use": "@vercel/static-build",
-      "config": {
-        "distDir": "staticfiles"
-      }
+      "use": "@vercel/bash"
     }
+    
   ],
   "routes": [
     {
       "src": "/static/(.*)",
       "dest": "/static/$1"
     },
+     {
+      "src": "/static/(.*)",
+      "dest": "staticfiles_build/static/$1"
+    },
     {
-      "src": "/(.*)",
+      "src": "/media/(.*)",
+      "dest": "media/$1"
+    },
+    {
+      "src": "/api/(.*)",
       "dest": "backend/wsgi.py"
     }
+    
   ]
 }
+
+
