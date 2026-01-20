@@ -19,19 +19,19 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 
 
 # Default SQLite database — works locally, keeps your old data
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
-    }
-}
-''''
+#DATABASES = {
+ #   'default': {
+  #      'ENGINE': 'django.db.backends.sqlite3',
+   #     'NAME': BASE_DIR / 'db.sqlite3',
+   # }
+#}
+'''
 #DATABASES ={
  #   'default':dj_database_url.config(
   #      default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
    #     conn_max_age=600
 #)}
-
+'''
 
 #This tells Django to read the Render PostgreSQL connection string from the DATABASE_URL environment variable.
 DATABASES = {
@@ -44,7 +44,7 @@ DATABASES = {
 
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
-
+'''
 DATABASES ={
     'default':{
         "ENGINE":'django.db.backends.postgresql',
