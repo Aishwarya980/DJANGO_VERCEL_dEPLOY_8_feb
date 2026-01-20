@@ -17,7 +17,7 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-'''
+
 # Default SQLite database — works locally, keeps your old data
 DATABASES = {
     'default': {
@@ -25,14 +25,14 @@ DATABASES = {
         'NAME': BASE_DIR / 'db.sqlite3',
     }
 }
-
+''''
 #DATABASES ={
  #   'default':dj_database_url.config(
   #      default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
    #     conn_max_age=600
 #)}
 
-'''
+
 #This tells Django to read the Render PostgreSQL connection string from the DATABASE_URL environment variable.
 DATABASES = {
     "default": dj_database_url.config(
@@ -42,7 +42,7 @@ DATABASES = {
     )
 }
 
-'''
+
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
 
 DATABASES ={
@@ -68,7 +68,7 @@ SECRET_KEY = 'django-insecure-4fn3&-jia142x=#k@f80s2f9i$oj&mix8=c1g4*i_v@#^5=f+b
 
 # SECURITY WARNING: don't run with debug turned on in production!
 #DEBUG = True
-DEBUG= False
+DEBUG= True
 
 
 ALLOWED_HOSTS = ["*"]
@@ -102,7 +102,7 @@ import cloudinary.api
 cloudinary.config(
     cloud_name='dlfxaa8zk',
     api_key='293788674824148',
-    api_secret="G1ETvkEGQ28QQTyIfKuvuPduAB0",
+    api_secret="G1ETvkEGQ28QQTyIfKuvuPduAB0"
 )
 
 '''
@@ -170,7 +170,7 @@ WSGI_APPLICATION = 'backend.wsgi.application'
 
 # DELETE THIS LINE
 CORS_ALLOW_ALL_ORIGINS = True 
-CORS_ALLOW_CREDENTIALS = True
+#CORS_ALLOW_CREDENTIALS = True
 
 # 2. Allow the frontend to submit forms (CSRF)
 #CSRF_TRUSTED_ORIGINS = [
@@ -242,7 +242,7 @@ if (BASE_DIR / "static").exists():
 STATIC_URL = '/static/'
 #STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles_build','static')
 STATICFILES_DIRS = [BASE_DIR / 'static']
-#STATIC_ROOT = BASE_DIR / "staticfiles"
+STATIC_ROOT = BASE_DIR / "staticfiles"
 STATICFILES_STORAGE = "whitenoise.storage.CompressedStaticFilesStorage"
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 STATICFILES_DIRS = []
