@@ -3,11 +3,11 @@ from cloudinary.models import CloudinaryField
 
 # Create your models here.
 class User(models.Model):
-    first_name = models.CharField(max_length=50,null=True)
-    last_name = models.CharField(max_length=50,null=True)
-    email = models.CharField(max_length=50,null=True,unique=True)
-    mobile = models.CharField(max_length=15,null=True)
-    password = models.CharField(max_length=50)
+    first_name = models.CharField(max_length=100,null=True)
+    last_name = models.CharField(max_length=100,null=True)
+    email = models.CharField(max_length=100,null=True,unique=True)
+    mobile = models.CharField(max_length=100,null=True)
+    password = models.CharField(max_length=100)
     reg_date = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
@@ -26,9 +26,9 @@ class Food(models.Model):
     category = models.ForeignKey(Category,on_delete=models.CASCADE)
     item_name = models.CharField(max_length=50)
     item_price = models.DecimalField(max_digits=50,decimal_places=2)
-    item_description = models.TextField(max_length=500,null=True,blank=True)
+    item_description = models.TextField(max_length=150,null=True,blank=True)
     image = CloudinaryField('image')
-    item_quantity = models.CharField(max_length=50)
+    item_quantity = models.CharField(max_length=30)
     is_available = models.BooleanField(default=True)
 
     def __str__(self):
@@ -39,7 +39,7 @@ class Food(models.Model):
 
 class Order(models.Model):
     user = models.ForeignKey(User,on_delete=models.CASCADE)
-    order_number = models.CharField(max_length=100,null=True)
+    order_number = models.CharField(max_length=60,null=True)
     food = models.ForeignKey(Food,on_delete=models.CASCADE)
     quantity = models.PositiveIntegerField(default=1)
     is_order_placed = models.BooleanField(default=False)
@@ -50,7 +50,7 @@ class Order(models.Model):
 
 class OrderAddress(models.Model):
     user = models.ForeignKey(User,on_delete=models.CASCADE)
-    order_number = models.CharField(max_length=100,null=True)
+    order_number = models.CharField(max_length=60,null=True)
     address = models.TextField()
     order_time = models.DateTimeField(auto_now_add=True)
     order_final_status = models.CharField(max_length=100,null=True)
@@ -61,8 +61,8 @@ class OrderAddress(models.Model):
 
 class FoodTracking(models.Model):
     order = models.ForeignKey(Order,on_delete=models.CASCADE)
-    remark = models.CharField(max_length=100,null=True)
-    status = models.CharField(max_length=100,null=True)
+    remark = models.CharField(max_length=50,null=True)
+    status = models.CharField(max_length=50,null=True)
     status_date = models.DateTimeField(auto_now_add=True)
     order_cancelled_by_user=models.BooleanField(null=True)
 
@@ -78,11 +78,11 @@ class PaymentDetail(models.Model):
         ('online','Online Payment')
     ]
     user = models.ForeignKey(User,on_delete=models.CASCADE)
-    order_number = models.CharField(max_length=100,null=True)
-    payment_mode = models.CharField(max_length=20,null=True,choices=PAYMENT_CHOICES)
-    card_number = models.CharField(max_length=100,null=True,blank=True)
-    expiry_date = models.CharField(max_length=100,null=True,blank=True)
-    cvv = models.CharField(max_length=7,null=True,blank=True)
+    order_number = models.CharField(max_length=50,null=True)
+    payment_mode = models.CharField(max_length=50,null=True,choices=PAYMENT_CHOICES)
+    card_number = models.CharField(max_length=50,null=True,blank=True)
+    expiry_date = models.CharField(max_length=50,null=True,blank=True)
+    cvv = models.CharField(max_length=50,null=True,blank=True)
     payment_date = models.DateTimeField(auto_now_add=True)
  #   payment_date = models.DateTimeField(default=timezone.now)
 

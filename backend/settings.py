@@ -10,6 +10,7 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/3.2/ref/settings/
 """
 #migrating to postgress database
+#https://vercel-frontend-react-9qyb.vercel.app/login
 import os
 import dj_database_url
 from pathlib import Path
@@ -21,18 +22,14 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # Default SQLite database — works locally, keeps your old data
 #DATABASES = {
  #   'default': {
-  #      'ENGINE': 'django.db.backends.sqlite3',
+  #     'ENGINE': 'django.db.backends.sqlite3',
    #     'NAME': BASE_DIR / 'db.sqlite3',
    # }
 #}
-'''
-#DATABASES ={
- #   'default':dj_database_url.config(
-  #      default='postgresql://backend_db_u2cm_user:aOUDmKIsjIALpHGSIEdhL6KvMD7HEo1L@dpg-d5alu52li9vc73b93ph0-a.virginia-postgres.render.com/backend_db_u2cm',
-   #     conn_max_age=600
-#)}
-'''
 
+
+
+'''
 #This tells Django to read the Render PostgreSQL connection string from the DATABASE_URL environment variable.
 DATABASES = {
     "default": dj_database_url.config(
@@ -41,10 +38,10 @@ DATABASES = {
         ssl_require=True   # recommended for remote DB
     )
 }
-
+'''
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
-'''
+
 DATABASES ={
     'default':{
         "ENGINE":'django.db.backends.postgresql',
@@ -55,7 +52,7 @@ DATABASES ={
         'PORT':'57754'
     }
 }
-'''
+
 
 
 
@@ -96,7 +93,7 @@ INSTALLED_APPS = [
 import cloudinary 
 import cloudinary.uploader
 import cloudinary.api 
-#import cloudinary_storage
+import cloudinary_storage
 
 
 cloudinary.config(
@@ -112,7 +109,7 @@ CLOUDINARY_STORAGE = {
     'API_SECRET': 'G1ETvKEGQ28QQTyIfKuvuPduAB0',
 }
 '''
-#DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
+DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
 
 #USE IT as environment variable in vercel,render
 #SECRET_KEY=your_secret
@@ -201,7 +198,7 @@ AUTH_PASSWORD_VALIDATORS = [
 
 # Ensure the required package (e.g., argon2-cffi) is installed via pip
 # python -m pip install django[argon2]
-
+'''
 PASSWORD_HASHERS = [
     'django.contrib.auth.hashers.Argon2PasswordHasher',
     'django.contrib.auth.hashers.PBKDF2PasswordHasher',
@@ -210,7 +207,7 @@ PASSWORD_HASHERS = [
     'django.contrib.auth.hashers.ScryptPasswordHasher',
 ]
 
-
+'''
 # Internationalization
 # https://docs.djangoproject.com/en/3.2/topics/i18n/
 
@@ -256,7 +253,7 @@ if (BASE_DIR / "static").exists():
 
 
 MEDIA_URL = '/media/'
-#MEDIA_ROOT = BASE_DIR/'media'
+MEDIA_ROOT = BASE_DIR/'media'
 #MEDIA_ROOT = os.path.join(BASE_DIR,'media')
 # Default primary key field type
 # https://docs.djangoproject.com/en/3.2/ref/settings/#default-auto-field

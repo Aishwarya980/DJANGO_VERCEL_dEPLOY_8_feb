@@ -82,7 +82,7 @@ def register_user(request):
 from django.db.models import  Q
 from django.contrib.auth.hashers import check_password
 #from django.contrib.auth import login as auth_login
-
+#supabase password : kmgQul98#@4
 #@csrf_exempt 
 @api_view(['POST'])
 def login_user(request):

@@ -13,8 +13,8 @@ class  CategorySerializer(serializers.ModelSerializer):
 class FoodSerializer(serializers.ModelSerializer):
     category_name = serializers.CharField(source='category.category_name',read_only=True)
     #image = serializers.ImageField(required=False)
-    #image = serializers.ImageField(use_url=True)
-    image = serializers.CharField(source='category.image.url',read_only=True,)
+    image = serializers.ImageField(use_url=True)
+    #image = serializers.CharField(source='image.url',read_only=True,)
     is_available = serializers.BooleanField(required=False,default=True)
     class Meta:
         model = Food
