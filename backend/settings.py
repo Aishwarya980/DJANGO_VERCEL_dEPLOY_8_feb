@@ -18,13 +18,15 @@ from pathlib import Path
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-
+#frontend deploy link -rontend-vercel-three-qtdx.vercel.app
+#frontend-vercel-three-qtdx-git-master-aishwarya980s-projects.vercel.app
+#frontend-vercel-three-qtdx-jc8qw478g-aishwarya980s-projects.vercel.app
 # Default SQLite database — works locally, keeps your old data
 #DATABASES = {
- #   'default': {
-  #     'ENGINE': 'django.db.backends.sqlite3',
-   #     'NAME': BASE_DIR / 'db.sqlite3',
-   # }
+#    'default': {
+#       'ENGINE': 'django.db.backends.sqlite3',
+#        'NAME': BASE_DIR / 'db.sqlite3',
+#    }
 #}
 
 
@@ -38,7 +40,7 @@ DATABASES = {
         ssl_require=True   # recommended for remote DB
     )
 }
-'''
+
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
 
@@ -52,8 +54,20 @@ DATABASES ={
         'PORT':'57754'
     }
 }
+'''
+#supabase postgresql remote database
+#postgresql://postgres:[YOUR-PASSWORD]@db.etouycjhaftnkmhmliwj.supabase.co:5432/postgres
 
-
+DATABASES ={
+    'default':{
+        "ENGINE":'django.db.backends.postgresql',
+        "NAME": 'postgres',
+        "USER":'postgres',
+        "PASSWORD":'kmgQul98#@4',
+        "HOST":'db.etouycjhaftnkmhmliwj.supabase.co',
+        'PORT':'5432'
+    }
+}
 
 
 
@@ -70,8 +84,11 @@ DEBUG= True
 
 ALLOWED_HOSTS = ["*"]
 #ALLOWED_HOSTS = [os.environ.get('dpg-d5alu52li9vc73b93ph0-a', '')]
+#frontend-vercel-three-g1eo.vercel.app
 
-
+#frontend-vercel-three-g1eo-git-master-aishwarya980s-projects.vercel.app
+#frontend-vercel-three-g1eo-c8joo5j9y-aishwarya980s-projects.vercel.app
+#frontend-vercel-three-g1eo-git-master-aishwarya980s-projects.vercel.app
 # Application definition
 INSTALLED_APPS = [
     'django.contrib.admin',
