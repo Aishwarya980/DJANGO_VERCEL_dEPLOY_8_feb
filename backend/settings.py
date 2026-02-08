@@ -43,6 +43,7 @@ DATABASES = {
 
 
 #postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
+#postgresql://postgres:OTzHRpyFARYSaMiBvqqunArtPpbDhzaq@metro.proxy.rlwy.net:57754/railway
 
 DATABASES ={
     'default':{
@@ -57,15 +58,20 @@ DATABASES ={
 '''
 #supabase postgresql remote database
 #postgresql://postgres:[YOUR-PASSWORD]@db.etouycjhaftnkmhmliwj.supabase.co:5432/postgres
+#postgresql://postgres:kmgQul98#@4@db.etouycjhaftnkmhmliwj.supabase.co:5432/postgres
+#postgresql://postgres.etouycjhaftnkmhmliwj:[YOUR-PASSWORD]@aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres 
 
-DATABASES ={
-    'default':{
-        "ENGINE":'django.db.backends.postgresql',
-        "NAME": 'postgres',
-        "USER":'postgres',
-        "PASSWORD":'kmgQul98#@4',
-        "HOST":'db.etouycjhaftnkmhmliwj.supabase.co',
-        'PORT':'5432'
+DATABASES = {
+    'default': {
+        "ENGINE": "django.db.backends.postgresql",
+        "NAME": "postgres",
+        "USER": "postgres.etouycjhaftnkmhmliwj",
+        "PASSWORD": "kmgQul98#@4",
+        "HOST": "aws-1-ap-southeast-1.pooler.supabase.com",
+        "PORT": "6543",
+        "OPTIONS": {
+            "sslmode": "require",
+        },
     }
 }
 
