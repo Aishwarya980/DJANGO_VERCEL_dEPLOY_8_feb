@@ -24,3 +24,7 @@ used supabse for remote database postgresql
 
 frontend part github linke:
 https://github.com/Aishwarya980/react_js_feb8_vercel.git
+
+output:
+HOme Page <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/156a5684-0278-4f9a-9a41-14519877d9da" />
+
