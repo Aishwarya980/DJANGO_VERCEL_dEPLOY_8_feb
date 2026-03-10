@@ -27,5 +27,18 @@ https://github.com/Aishwarya980/react_js_feb8_vercel.git
 
 output:
 Home Page <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/156a5684-0278-4f9a-9a41-14519877d9da" /> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/12e7ca17-8d8a-4474-bc45-983fa9777d98" />
+Menu Page:<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ea95c973-8cf1-4c32-bdb2-dbacf09940e4" /><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/917cd5a4-6dba-4fba-810c-249ad907c633" /> features in menu page :<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e8161e10-e32d-4867-bb36-138fd9124f8b" />
+Register Page: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42201a27-7a94-47fe-996a-f4cdd9db2c1f" />
+Login Page: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/143329ad-29b3-4060-b189-9ca2bc995492" /> 
+Home Page after login with user: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d62f9cb2-3c9c-4bb7-b954-d7b70b57b227" />
+Make Order: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/87969a21-4a62-443e-ab38-31c512913794" />
+Add To Cart: ![Uploading image.png…]()
+
+
+
+
+
+
+
 
 
