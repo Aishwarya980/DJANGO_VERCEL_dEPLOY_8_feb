@@ -46,7 +46,27 @@ Admin can add food items :
 Manage Food items page where admin can delete edit food item: 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42c809f1-909a-45a2-bee9-8d9c1eb5ecbf" />
 Admin can view Details of Not Confirmed Order:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/01b3c3c5-4685-4ba0-8b99-b9034e7bfa88" />
+Admin can view Details of  Confirmed Order:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/48f355d6-3c5a-4b96-9787-c2ad3edbb841" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f83ee926-62c3-4267-9f2e-330b76e6590a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c5cd0922-6da5-4dce-919f-96bc09615292" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f8cfa7f2-a0b5-4d19-b3ac-48bd27b80303" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e8780bbc-d3d7-4711-8f77-7d217d561027" />
+Admin can serach orders by order number:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5e77d87e-7283-48d0-ae00-1456ad184514" />
+View Detail of order for Admin:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/804c58e7-3048-4c8c-9165-e74655e7d8ee" />
+Manage Reviews:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/944573c0-e938-4db2-8e42-7887ecaeaf51" />
 ![Uploading image.png…]()
+![Uploading image.png…]()
+
+
+
+
+
+
 
 
 
