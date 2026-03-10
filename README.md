@@ -34,7 +34,18 @@ Home Page after login with user: <img width="1920" height="1080" alt="image" src
 Make Order: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/87969a21-4a62-443e-ab38-31c512913794" />
 Add To Cart: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/32dd9760-4bd5-40cd-a9e7-de45b6a37ee8" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43af950a-f3c3-49ed-b1bd-2548e46b331c" /> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8402cca9-f1d8-44aa-bcc7-17badd45c273" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0af0ca0-2bf9-4fda-9eec-5a216ae5cb53" />![Uploading image.png…]()
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0af0ca0-2bf9-4fda-9eec-5a216ae5cb53" /><img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8507e825-1549-4464-ad3b-0e3cdb89deca" />
+Invoice genrator:<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a5b6bc6f-7a26-4533-96cd-4c1ec08de780" />   Edit Profile:<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/db263361-9bc2-4e5b-8f42-711cf85eadec" />
+Admin Login: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43f71cc4-7115-4685-9206-ebc7812b47b8" />
+Admin Dashboard : <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/315ff414-3a7d-4794-a326-5866aec4cc65" />
+Registered User list in admin dashboard: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/52865024-d18d-4fac-b61a-6dc08622cab1" />
+Admin can add new category of Dish : <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75a08073-8f77-4fed-8383-86f088cb06d9" />
+Manage Categories of Dishes by admin : ![Uploading image.png…]()
+
+
+
+
+
 
 
 
