@@ -40,7 +40,15 @@ Admin Login: <img width="1920" height="1080" alt="image" src="https://github.com
 Admin Dashboard : <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/315ff414-3a7d-4794-a326-5866aec4cc65" />
 Registered User list in admin dashboard: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/52865024-d18d-4fac-b61a-6dc08622cab1" />
 Admin can add new category of Dish : <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/75a08073-8f77-4fed-8383-86f088cb06d9" />
-Manage Categories of Dishes by admin : ![Uploading image.png…]()
+Manage Categories of Dishes by admin : <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb65e747-9591-4efb-9da4-86749de08938" />
+Admin can add food items :
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bbaca67f-55ae-4b81-8217-5024ed703a69" />
+Manage Food items page where admin can delete edit food item: 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/42c809f1-909a-45a2-bee9-8d9c1eb5ecbf" />
+Admin can view Details of Not Confirmed Order:
+![Uploading image.png…]()
+
+
 
 
 
