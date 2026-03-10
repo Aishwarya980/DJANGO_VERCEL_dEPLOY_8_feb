@@ -32,7 +32,13 @@ Register Page: <img width="1920" height="1080" alt="image" src="https://github.c
 Login Page: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/143329ad-29b3-4060-b189-9ca2bc995492" /> 
 Home Page after login with user: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d62f9cb2-3c9c-4bb7-b954-d7b70b57b227" />
 Make Order: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/87969a21-4a62-443e-ab38-31c512913794" />
-Add To Cart: ![Uploading image.png…]()
+Add To Cart: <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/32dd9760-4bd5-40cd-a9e7-de45b6a37ee8" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43af950a-f3c3-49ed-b1bd-2548e46b331c" /> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8402cca9-f1d8-44aa-bcc7-17badd45c273" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e0af0ca0-2bf9-4fda-9eec-5a216ae5cb53" />![Uploading image.png…]()
+
+
+
+
 
 
 
